@@ -11,6 +11,10 @@
 ## Eurisko/AM/RLL
 * Wikipedia Articles: https://en.wikipedia.org/wiki/Eurisko, https://en.wikipedia.org/wiki/Automated_Mathematician
 
+### Discussion
+* Discord: https://discord.gg/vhsmVCwgvK
+* https://www.lesswrong.com/posts/t47TeAbBYxYgqDGQT/let-s-reimplement-eurisko
+
 ### External Documentation
 * https://github.com/ConnorJL/EURISKO/blob/main/exploration.md
 * https://github.com/aindilis/eurisko-resources/tree/master

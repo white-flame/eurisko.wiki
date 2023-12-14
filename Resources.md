@@ -11,6 +11,9 @@
 ## Eurisko/AM/RLL
 * Wikipedia Articles: https://en.wikipedia.org/wiki/Eurisko, https://en.wikipedia.org/wiki/Automated_Mathematician
 
+### External Documentation
+* https://github.com/ConnorJL/EURISKO/blob/main/exploration.md
+
 ### Papers
 TODO: Provide more papers; Decide whether to use DOI refs or SciHub links or something else
 

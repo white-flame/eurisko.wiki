@@ -8,7 +8,7 @@
 * Guide to Medley: https://interlisp.org/documentation/20211225-interlisp-book-2.pdf
 * Reference: https://interlisp.org/documentation/IRM.pdf
 
-## EURISKO/AM/RLL
+## Eurisko/AM/RLL
 * Wikipedia Articles: https://en.wikipedia.org/wiki/Eurisko, https://en.wikipedia.org/wiki/Automated_Mathematician
 
 ### Papers

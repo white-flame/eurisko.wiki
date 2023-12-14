@@ -13,6 +13,7 @@
 
 ### External Documentation
 * https://github.com/ConnorJL/EURISKO/blob/main/exploration.md
+* https://github.com/aindilis/eurisko-resources/tree/master
 
 ### Papers
 TODO: Provide more papers; Decide whether to use DOI refs or SciHub links or something else

@@ -12,4 +12,9 @@
 * Wikipedia Articles: https://en.wikipedia.org/wiki/Eurisko, https://en.wikipedia.org/wiki/Automated_Mathematician
 
 ### Papers
-TODO: Provide papers; Decide whether to use DOI refs or SciHub links or something else
+TODO: Provide more papers; Decide whether to use DOI refs or SciHub links or something else
+
+The Nature of Heuristics:
+* https://users.cs.northwestern.edu/~mek802/papers/not-mine/Lenat_nature_of_heuristics.pdf
+* https://users.cs.northwestern.edu/~mek802/papers/not-mine/Lenat_1983_theory_formation_by_heuristic_search.pdf
+* https://users.cs.northwestern.edu/~mek802/papers/not-mine/Lenat_EURISKO.pdf

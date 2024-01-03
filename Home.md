@@ -1,6 +1,4 @@
-Welcome to the Eurisko wiki!
-
-It's open for people to post their knowledge & discoveries about the original code base.
+Welcome to the Eurisko wiki! It's open for people to post their knowledge & discoveries about the original code base.
 
 Small snippets of info & observations are welcome on this page, larger pages can be found on the right.
 

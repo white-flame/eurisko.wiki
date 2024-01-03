@@ -2,7 +2,7 @@ Welcome to the Eurisko wiki!
 
 It's open for people to post their knowledge & discoveries about the original code base.
 
-Small snippets of info & observations are welcome on this page.
+Small snippets of info & observations are welcome on this page, larger pages can be found on the right.
 
 ### RLL
 There's no indication of any RLL input files in the saildart archive. I grepped the entire thing for unique Unit names, and nothing but EUR and dribble files came up. Lenat might have had tools for editing the Units in EUR, though. - wf

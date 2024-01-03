@@ -2,8 +2,6 @@ Cataloging the various areas in the [DBL](https://www.saildart.org/DBL) archives
 
 These descriptions are generated from a pretty cursory skim of the contents. Feel free to update this further.
 
-[T](https://www.saildart.org/[,DBL]/)
-
 |Topic|Area | Years | Description |
 |---|---|---|--|
 |PUP6/BEINGS|

@@ -13,4 +13,4 @@ There's no indication of any RLL input files in the saildart archive. I grepped 
 AM simply ran until it ran out of RAM. Eurisko might operate the same way, with no noticeable exit state. - wf
 
 ### Files
-From Stephen Kaisler: "For EUR: AllHEU-1 and AllHEU-2 are related to its operation, FLEETC and FLEETQ are specifications for ships for the Naval competition that Doug used EURISKO for.
+From Stephen Kaisler: "For EUR: AllHEU-1 and AllHEU-2 are related to its operation, FLEETC and FLEETQ are specifications for ships for the Naval competition that Doug used EURISKO for." - wf

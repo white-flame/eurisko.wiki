@@ -11,7 +11,7 @@ Similar grepping also makes it highly unlikely that the Traveller heuristics are
 ## Execution
 "EURISKO would run all night, said Feigenbaum. Each morning, Lenat would pick a few best moves. EURISKO continued searching; Lenat continued evaluating and pruning the searches daily, for months. Together, Lenat and EURISKO found an unexpected winning move in the huge game search space that he took to the world championship, and won." From [nih.gov](https://nihrecord.nih.gov/2019/11/15/feigenbaum-searches-signs-computer-creativity)
 
-AM simply ran until it ran out of RAM. Eurisko might operate the same way, with no noticeable exit state. The Medley Interlisp version blows the stack at some point, meaning the datastructures might have gotten too large to traverse recursively... or it could be a bug. - wf
+AM simply ran until it ran out of RAM, streaming its "interesting" finds to its output as it found them. Eurisko might operate the same way, with no noticeable exit state. The Medley Interlisp version blows the stack at some point, meaning the datastructures might have gotten too large to traverse recursively... or it could be a bug. - wf
 
 ## Files
 From Stephen Kaisler: "For EUR: AllHEU-1 and AllHEU-2 are related to its operation, FLEETC and FLEETQ are specifications for ships for the Naval competition that Doug used EURISKO for." - wf

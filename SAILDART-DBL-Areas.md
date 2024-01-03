@@ -27,7 +27,7 @@ These descriptions are generated from a pretty cursory skim of the contents. Fee
 ||[RLL](https://www.saildart.org/[RLL,DBL]/) | 1981-84 |RLL code (not canonical location?) & discussion, WHERE.RLL has an index of many files|
 |Misc|
 ||[NOT](https://www.saildart.org/[NOT,DBL]/) | 1974-76 |notes & emails|
-||[ADM](https://www.saildart.org/[ADM,DBL]/) | 1975-76 |administrative emails and notes|
+||[ADM](https://www.saildart.org/[ADM,DBL]/) | 1975-76 |administrative notes & emails|
 ||[T](https://www.saildart.org/[T,DBL]/)   | 1974 |templates for papers?|
 ||[MEL](https://www.saildart.org/[MEL,DBL]/) | 1975 |paper by Merle Lenat, "Critique of 'Between Parent and Child'"|
 |Course related|

@@ -2,16 +2,16 @@ Welcome to the Eurisko wiki! It's open for people to post their knowledge & disc
 
 Small snippets of info & observations are welcome on this page, larger pages can be found on the right.
 
-### RLL
-It appears that RLL was an editing environment of sorts, and one that Lenat et al did not feel met its goals. There's no indication of any RLL input files in the saildart archive. I grepped the entire thing for unique Unit names, and nothing but EUR and dribble files came up. So the Units established in the EUR file were likely created in situ and don't have a smaller canonical representation that expanded into the large DEFPROPS forms.
+## RLL
+It appears that RLL was an editing environment of sorts, and one that Lenat et al did not feel met its goals. There's no indication of any RLL input files in the saildart archive. I grepped the entire thing for unique Unit names, and nothing but EUR and dribble files came up. So the Units established in the EUR file were likely created in situ and don't have a smaller canonical representation that expanded into the large DEFPROPS forms. - wf
 
-### Traveller
+## Traveller
 Similar grepping also makes it highly unlikely that the Traveler heuristics are present in SAILDART, unless by chance the respective RLL edit state were held in a binary image somewhere. Only 2 files, FLEET.C and FLEET.Q in [AM,DBL], contain Traveller specs, and those appear to be output reports that Doug was analyzing. The EURISKO files also only date up to February 1981, over 4 months before the first TCS championships were held. According to Feigenbaum's talk referenced below, Lenat ran his EURISKO TCS searches on Xerox PARC machines at their facility, not on the Stanford campus. - wf
 
-### Execution
+## Execution
 "EURISKO would run all night, said Feigenbaum. Each morning, Lenat would pick a few best moves. EURISKO continued searching; Lenat continued evaluating and pruning the searches daily, for months. Together, Lenat and EURISKO found an unexpected winning move in the huge game search space that he took to the world championship, and won." From [nih.gov](https://nihrecord.nih.gov/2019/11/15/feigenbaum-searches-signs-computer-creativity)
 
 AM simply ran until it ran out of RAM. Eurisko might operate the same way, with no noticeable exit state. The Medley Interlisp version blows the stack at some point, meaning the datastructures might have gotten too large to traverse recursively... or it could be a bug. - wf
 
-### Files
+## Files
 From Stephen Kaisler: "For EUR: AllHEU-1 and AllHEU-2 are related to its operation, FLEETC and FLEETQ are specifications for ships for the Naval competition that Doug used EURISKO for." - wf

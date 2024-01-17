@@ -30,3 +30,8 @@ The Nature of Heuristics:
 [Why AM and Eurisko Appear to Work](https://cdn.aaai.org/AAAI/1983/AAAI83-059.pdf)
 
 
+## Similar Systems (Discovery Systems)
+
+### Cyrano
+
+[Thesis](https://web.archive.org/web/20050122170922/http://web.media.mit.edu/~haase/thesis/)

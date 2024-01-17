@@ -26,3 +26,7 @@ The Nature of Heuristics:
 * https://users.cs.northwestern.edu/~mek802/papers/not-mine/Lenat_nature_of_heuristics.pdf
 * https://users.cs.northwestern.edu/~mek802/papers/not-mine/Lenat_1983_theory_formation_by_heuristic_search.pdf
 * https://users.cs.northwestern.edu/~mek802/papers/not-mine/Lenat_EURISKO.pdf
+
+[Why AM and Eurisko Appear to Work](https://cdn.aaai.org/AAAI/1983/AAAI83-059.pdf)
+
+

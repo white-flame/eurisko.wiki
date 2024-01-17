@@ -28,6 +28,7 @@ The Nature of Heuristics:
 * https://users.cs.northwestern.edu/~mek802/papers/not-mine/Lenat_EURISKO.pdf
 
 [Why AM and Eurisko Appear to Work](https://cdn.aaai.org/AAAI/1983/AAAI83-059.pdf) <br />
+[Automated Mathematician](https://apps.dtic.mil/dtic/tr/fulltext/u2/a155378.pdf) AM <br />
 [A Representation Language Language](https://cdn.aaai.org/AAAI/1980/AAAI80-047.pdf) RRL <br />
 
 ## Similar Systems (Discovery Systems)

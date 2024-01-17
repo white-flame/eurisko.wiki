@@ -34,4 +34,5 @@ The Nature of Heuristics:
 
 ### Cyrano
 
-[Thesis](https://web.archive.org/web/20050122170922/http://web.media.mit.edu/~haase/thesis/)
+[Thesis](https://web.archive.org/web/20050122170922/http://web.media.mit.edu/~haase/thesis/) <br />
+[Discovery Systems](ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-898.pdf) <br />

@@ -19,6 +19,8 @@
 * https://github.com/ConnorJL/EURISKO/blob/main/exploration.md
 * https://github.com/aindilis/eurisko-resources/tree/master
 
+* https://blog.tomrochette.com/agi/papers/douglas-lenat-eurisko-a-program-that-learns-new-heuristics-and-domain-concepts
+
 ### Papers
 TODO: Provide more papers; Decide whether to use DOI refs or SciHub links or something else
 

@@ -15,8 +15,9 @@ Link to the talk this is from: https://youtu.be/gE1WCGeBRSc?t=2434
 
 AM simply ran until it ran out of RAM, streaming its "interesting" finds to its output as it found them. Eurisko might operate the same way, with no noticeable exit state. The Medley Interlisp version blows the stack at some point, meaning the datastructures might have gotten too large to traverse recursively... or it could be a bug. - wf
 
+
+### Interactive Usage of the Medley Interlisp Version
+On starting, answer no when it asks if you're ready to start. You can then type `(START)` to proceed manually, without being in eternal mode, which means that it will regularly pause to let you read the logs - and during these pauses, you can press CTRL-D to return to the lisp prompt. There, you can use general lisp commands to examine the state of the system, including ones defined by Eurisko, such as GatherExamples, like so: `(GatherExamples 'Heuristic)`, which will show a list of currently known heuristics. Once you're satisfid with your examinations and/or changes to the system, you can make Eurisko continue by calling `(START)` again.
+
 ## Files
 From Stephen Kaisler: "For EUR: AllHEU-1 and AllHEU-2 are related to its operation, FLEETC and FLEETQ are specifications for ships for the Naval competition that Doug used EURISKO for." - wf
-
-##Interactive Usage of the Medley Interlisp Version
-On starting, answer no when it asks if you're ready to start. You can then type `(START)` to proceed manually, without being in eternal mode, which means that it will regularly pause to let you read the logs - and during these pauses, you can press CTRL-D to return to the lisp prompt. There, you can use general lisp commands to examine the state of the system, including ones defined by Eurisko, such as GatherExamples, like so: `(GatherExamples 'Heuristic)`, which will show a list of currently known heuristics. Once you're satisfid with your examinations and/or changes to the system, you can make Eurisko continue by calling `(START)` again.

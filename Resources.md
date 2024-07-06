@@ -40,4 +40,5 @@ The Nature of Heuristics:
 Written by Ken Haase, as a successor to Eurisko, after gaining hands-on experience with it at PARC.
 
 [Thesis](https://web.archive.org/web/20050122170922/http://web.media.mit.edu/~haase/thesis/) <br />
-[Discovery Systems](ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-898.pdf) <br />
+[Discovery Systems](ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-898.pdf) (1986)  
+[Discovery Systems: From AM to Cyrano](https://dspace.mit.edu/bitstream/handle/1721.1/41178/AI_WP_293.pdf) (1987)

@@ -1,5 +1,3 @@
-# Knowledge Base
-
 This is the code that tracks what the program has discovered. It is comprised of a number of units, each of which has a number of properties, including a worth value that is used by the program to decide what to prioritize. These units are interrelated, and the program does some truth maintenance on them, but not very much.
 
 ## Units

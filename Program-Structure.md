@@ -4,7 +4,7 @@ The Eurisko program has three main components - the code for running the program
 
 ## Main Program Code
 
-This is the code that actually runs the program. It has several components. First, it has the initialization code, found in the `(initialize-eurisko)` function, which iterates through the knowledge base and does some basic truth maintenance, setup, and error checking. Then it has the code for running the programs main loop, and repeatedly working on tasks and focusing on units. Finally, it has a variety of utility functions that are called by the rest of the program.
+This is the code that actually runs the program. It has several components. First, it has the initialization code, which iterates through the knowledge base and does some basic truth maintenance, setup, and error checking. Then it has the code for running the programs main loop, and repeatedly working on tasks and focusing on units. Finally, it has a variety of utility functions that are called by the rest of the program.
 
 ## Knowledge Base
 

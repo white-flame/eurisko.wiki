@@ -1,5 +1,3 @@
-# Heuristics
-
 This is the code that adds to the knowledge base. All heuristics are represented as units, so they are additionally part of the knowledge base, and can be modified and added to by the program as it runs, albeit very imperfectly.
 
 ## `(WorkOnUnit)` Heuristics vs `(WorkOnTask)` Heuristics

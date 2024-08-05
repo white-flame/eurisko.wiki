@@ -1,5 +1,3 @@
-# Program Structure
-
 The Eurisko program has three main components - the code for running the program, the knowledge base it works upon, and the heuristics it uses to add to that knowledge base.
 
 ## [Main Program Code](https://github.com/white-flame/eurisko/wiki/Main-Program-Code)

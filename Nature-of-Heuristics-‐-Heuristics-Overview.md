@@ -82,88 +82,74 @@ THEN axiomatize the problem and apply the Resolution method
 Below are Heuristics specifically set out after introducing Eurisko
 ***
 
-### H12 (31)
+### H12 (31) [H2, partially]
 IF the results of performing f have always been numerous and worthless,  
 THEN lower the expected worth of f
 
-This heuristic is vaguely similar to H2, in our version of the Eurisko code.
-
-### H13 (31)
+### H13 (31) [H1]
 IF the results of performing f are only occasionally useful,  
 THEN consider creating new specializations of f by specializing some slots of f
 
-This heuristic is roughly analogous to H1, in our version of the Eurisko code.
-
-### H14 (31)
+### H14 (31) [H19]
 IF a newly-synthesized concept has slots that coincide in value with
 those of an already-existing concept,  
 THEN the new concept should be destroyed because it is redundant.
 
-This heuristic is roughly analogous to H19, in our version of the Eurisko code.
-
-### H15 (32)
+### H15 (32) [H5-Criterial]
 IF the results of performing f are only occasionally useful,  
 THEN consider creating new specializations of f
 by specializing some criterial slots of f
 
-This heuristic is roughly analogous to H5-Criterial, in our version of the Eurisko code.
-
-### H16 (32)
+### H16 (32) [H5-Good]
 IF the results of performing f are only occasionally useful,  
 THEN consider creating new specializations of f
 by specializing some highly-rated slots of f
 
-This heuristic is roughly analogous to H5-Good, in our version of the Eurisko code.
-
-### H17 (32)
+### H17 (32) [None]
 IF modifying any "IF-"part of a heuristic H,  
 THEN don't replace "AND" by any other predicate
 
-This heuristic has no obvious analogues in our version of the Eurisko code.
-
-### H18 (32)
+### H18 (32) [H19-Criterial]
 IF a newly-synthesized concept has criterial slots that coincide in
 value with those of an already-existing concept,  
 THEN the new concept should be destroyed because it is redundant
 
-This heuristic is roughly analogous to H19-criterial, in our version of the Eurisko code.
-
-### H19 (37)
+### H19 (37) [H21]
 IF (for many units v) most of the entries on u.r are also on u.s,  
 THEN-ASSERT that r is a subslot 1 of s (with justification Hl9)
 
-### H20 (37)
+### H20 (37) [None]
 IF a concept v is created with a value in its DefinedUsing slot,  
 THEN place that value in u's GoodConjecUnits slot (justif= H19)
 
-### H21 (40)
+### H21 (40) [None]
 IF most units in the system have very large s slots
 (i.e., have many entries stored therein)  
 THEN propose a new task: replace s by new specializations of s
 
-### H22 (40)
+### H22 (40) [None]
 IF a slot s is very important, and all its values are units,  
 THEN-CREATE-NEW-KIND-OF-SLOT which contains
 "all the relations among the values of my s slot"
 
-### H23 (40)
+### H23 (40) [None]
 IF the problem is a geometric one,  
 THEN draw a diagram
 
-### H24 (40)
+### H24 (40) [None]
 IF most units have most of their possible slots filled in,  
 THEN shift from property lists to record structures
 
-### H25 (40)
+### H25 (40) [None]
 IF some operation is performed frequently
 THEN shift to a representation in which it is inexpensive to perform
 
-### H26 (41)
+### H26 (41) [None]
 IF (for many units v) the s slot of v contains the same values v<sub>i</sub>,  
 THEN-ADD-VALUE v<sub>i</sub> to the ExpectedEntries slot of
 the Typical-s-slot unit.
 
-### H27 (41)
+### H27 (41) [None]
 IF a concept u gets entries X and Y on its GoodConjecUnits slot,  
 THEN-PREDICT: u will also eventually get Inverse(X), Inverse(Y),
 and Compose(X.Y) there as well.

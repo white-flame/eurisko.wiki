@@ -15,6 +15,9 @@ Link to the talk this is from: https://youtu.be/gE1WCGeBRSc?t=2434
 
 AM simply ran until it ran out of RAM, streaming its "interesting" finds to its output as it found them. Eurisko might operate the same way, with no noticeable exit state. The Medley Interlisp version blows the stack at some point, meaning the datastructures might have gotten too large to traverse recursively... or it could be a bug. - wf
 
+```
+So new concepts, conjectures, theorems, etc emerge all the time; as they are investigated, some turn out to be useful and some turn out to be dead-ends; using a fixed set of guiding heuristics, the rate at which useful new discoveries are made will decline gradually over time; eventually it's worth pausing in the search for domain-specific knowledge, and turning instead to the problem of finding new heuristics (perhaps by abstracting recent experiences in the task domain). The discoverer later returns to his original task, armed with new and hopefully more powerful heuristics. He keeps his eye on the new ones, trying to gain enough experience with them to evaluate just how useful they really are.
+```
 
 ### Interactive Usage of the Medley Interlisp Version
 On starting, answer no when it asks if you're ready to start. You can then type `(START)` to proceed manually, without being in eternal mode, which means that it will regularly pause to let you read the logs - and during these pauses, you can press CTRL-D to return to the lisp prompt. There, you can use general lisp commands to examine the state of the system, including ones defined by Eurisko, such as GatherExamples, like so: `(GatherExamples 'Heuristic)`, which will show a list of currently known heuristics. Once you're satisfied with your examinations and/or changes to the system, you can make Eurisko continue by calling `(START)` again.

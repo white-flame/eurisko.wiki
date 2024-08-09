@@ -1,5 +1,5 @@
 ## Overview
-This page covers Heuristics as outline in Lenat's Dec 1981.
+This page covers Heuristics as outlined in Lenat's Dec 1981.
 The heuristics mentioned in this article seem to be a collection of AM heuristics and a collection of theoretical heuristics that were meant to be in Eurisko. (The code available does not necessarily use these heuristics, either in the same designation H_nn_ or at all)
 
 ## Heuristics

@@ -49,3 +49,67 @@ THEN apply ```Defn(f)``` to random entries on ```Examples(Domain(f))```
 #### Description
 One relevant heuristic, H5 (see Figure 7) said to look at the domain of Set-Equality (which was pairs of sets), look at the Sets concept look at its Examples slot, pick (randomly) a pair of sets from there, and feed them as the input to the definition of Set-Equality, thereby producing an output of either T (true) or NIL (false). By this method, a few examples of Set-Equality were found, but hundreds of non-examples were rejected in the process --after all, very few random sets are equal to each other. This illustrates how a few entries for the Examples slot of Set-equality were recorded.
 
+### H6 (12)
+IF a few Examples(x) are found, but over 90% are Non-examples,  
+THEN (someday) define and study various Generalizations of x
+
+### H7 (12)
+IF task is to generalize f, f Is-a Op of any kind,
+and one Defn(f) has two or more conjoined recursive calls on f,  
+THEN define a new Op similar to f but with one conjunct excised
+
+### H8 (19)
+IF you are guessing the truth of a conjecture,  
+THEN draw a diagram and see if it holds in that analogic model
+
+### H9 (19)
+IF one quantity is spoken of as a function of another,  
+THEN graph it, and visually inspect the graph
+
+### H10 (19)
+IF you are stumped for a solution,  
+THEN ask a human expert for the answer
+
+### H11 (19)
+IF you are stumped for a solution,  
+THEN do a realtime simulation to obtain an approximate answer
+
+### H11 (19) [Yes, 2 elevens are shown in the paper]
+IF you are stumped for a solution,  
+THEN axiomatize the problem and apply the Resolution method
+
+***
+Below are Heuristics specifically set out after introducing Eurisko
+***
+
+### H12 (31)
+IF the results of performing f have always been numerous and worthless,  
+THEN lower the expected worth of f
+
+### H13 (31)
+IF the results of performing f are only occasionally useful,  
+THEN consider creating new specializations of f by specializing some slots of f
+
+### H14 (31)
+IF a newly-synthesized concept has slots that coincide in value with
+those of an already-existing concept,  
+THEN the new concept should be destroyed because it is redundant.
+
+### H15 (32)
+IF the results of performing f are only occasionally useful,  
+THEN consider creating new specializations of f
+by specializing some criterial slots of f
+
+### H16 (32)
+IF the results of performing f are only occasionally useful,  
+THEN consider creating new specializations of f
+by specializing some highly-rated slots of f
+
+### H17 (32)
+IF modifying any "IF-"part of a heuristic H,  
+THEN don't replace "AND" by any other predicate
+
+### H18 (32)
+IF a newly-synthesized concept has criterial slots that coincide in
+value with those of an already-existing concept,  
+THEN the new concept should be destroyed because it is redundant

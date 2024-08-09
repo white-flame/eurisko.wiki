@@ -86,7 +86,7 @@ Below are Heuristics specifically set out after introducing Eurisko
 IF the results of performing f have always been numerous and worthless,  
 THEN lower the expected worth of f
 
-### H13 (31) [H1, H5]
+### H13 (31) [H1, H5?]
 IF the results of performing f are only occasionally useful,  
 THEN consider creating new specializations of f by specializing some slots of f
 

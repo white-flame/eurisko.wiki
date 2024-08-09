@@ -86,33 +86,47 @@ Below are Heuristics specifically set out after introducing Eurisko
 IF the results of performing f have always been numerous and worthless,  
 THEN lower the expected worth of f
 
+This heuristic is vaguely similar to H2, in our version of the Eurisko code.
+
 ### H13 (31)
 IF the results of performing f are only occasionally useful,  
 THEN consider creating new specializations of f by specializing some slots of f
+
+This heuristic is roughly analogous to H1, in our version of the Eurisko code.
 
 ### H14 (31)
 IF a newly-synthesized concept has slots that coincide in value with
 those of an already-existing concept,  
 THEN the new concept should be destroyed because it is redundant.
 
+This heuristic is roughly analogous to H19, in our version of the Eurisko code.
+
 ### H15 (32)
 IF the results of performing f are only occasionally useful,  
 THEN consider creating new specializations of f
 by specializing some criterial slots of f
+
+This heuristic is roughly analogous to H5-Criterial, in our version of the Eurisko code.
 
 ### H16 (32)
 IF the results of performing f are only occasionally useful,  
 THEN consider creating new specializations of f
 by specializing some highly-rated slots of f
 
+This heuristic is roughly analogous to H5-Good, in our version of the Eurisko code.
+
 ### H17 (32)
 IF modifying any "IF-"part of a heuristic H,  
 THEN don't replace "AND" by any other predicate
+
+This heuristic has no obvious analogues in our version of the Eurisko code.
 
 ### H18 (32)
 IF a newly-synthesized concept has criterial slots that coincide in
 value with those of an already-existing concept,  
 THEN the new concept should be destroyed because it is redundant
+
+This heuristic is roughly analogous to H19-criterial, in our version of the Eurisko code.
 
 ### H19 (37)
 IF (for many units v) most of the entries on u.r are also on u.s,  

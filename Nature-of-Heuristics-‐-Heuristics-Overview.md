@@ -113,3 +113,43 @@ THEN don't replace "AND" by any other predicate
 IF a newly-synthesized concept has criterial slots that coincide in
 value with those of an already-existing concept,  
 THEN the new concept should be destroyed because it is redundant
+
+### H19 (37)
+IF (for many units v) most of the entries on u.r are also on u.s,  
+THEN-ASSERT that r is a subslot 1 of s (with justification Hl9)
+
+### H20 (37)
+IF a concept v is created with a value in its DefinedUsing slot,  
+THEN place that value in u's GoodConjecUnits slot (justif= H19)
+
+### H21 (40)
+IF most units in the system have very large s slots
+(i.e., have many entries stored therein)  
+THEN propose a new task: replace s by new specializations of s
+
+### H22 (40)
+IF a slot s is very important, and all its values are units,  
+THEN-CREATE-NEW-KIND-OF-SLOT which contains
+"all the relations among the values of my s slot"
+
+### H23 (40)
+IF the problem is a geometric one,  
+THEN draw a diagram
+
+### H24 (40)
+IF most units have most of their possible slots filled in,  
+THEN shift from property lists to record structures
+
+### H25 (40)
+IF some operation is performed frequently
+THEN shift to a representation in which it is inexpensive to perform
+
+### H26 (41)
+IF (for many units v) the s slot of v contains the same values v<sub>i</sub>,  
+THEN-ADD-VALUE v<sub>i</sub> to the ExpectedEntries slot of
+the Typical-s-slot unit.
+
+### H27 (41)
+IF a concept u gets entries X and Y on its GoodConjecUnits slot,  
+THEN-PREDICT: u will also eventually get Inverse(X), Inverse(Y),
+and Compose(X.Y) there as well.
